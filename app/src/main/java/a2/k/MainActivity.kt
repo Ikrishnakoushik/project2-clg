@@ -1,4 +1,4 @@
-package kanoj.language_support
+package krishna.language_support
 
 import android.content.Intent
 import android.content.res.Configuration
