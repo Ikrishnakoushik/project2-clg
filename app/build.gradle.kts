@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "kanoj.language_support"
+    namespace = "krishna.language_support"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "kanoj.language_support"
+        applicationId = "krishna.language_support"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
